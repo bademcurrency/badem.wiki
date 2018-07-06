@@ -17,7 +17,8 @@ The easiest way to set up a Badem node is to use Docker. It does the installatio
 2. Edit "Badem/config.json" with a text editor. (e.g `nano Badem/config.json`).<br>
 "rpc_enable": "**false**" -> "rpc_enable": "**true**"<br>
 "enable_control": "**false**" -> "enable_control": "**true**"
-Both of them must be true.
+Both of them must be true.<br>
+"address": "**::1**" -> "address": "**::ffff:0.0.0.0**"
 
 3. Start the node again, and use the following commands to create a wallet and add an account:<br>
 `curl -d '{ "action" : "wallet_create" }' [::1]:2225` Output is your "wallet ID", you can use to reference this wallet in other API commands.<br>
