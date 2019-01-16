@@ -25,4 +25,4 @@ Both of them must be true.<br>
 `curl -d '{ "action" : "wallet_create" }' [::1]:2225` Output is your "wallet ID", you can use to reference this wallet in other API commands.<br>
 `curl -d '{ "action": "account_create", "wallet": "000D1BAEC8EC208142C99059B393051BAC8380F9B5A2E6B2489A277D81789F3F" }' [::1]:2225` Put your own wallet ID. Output is your Badem address.<br>
 
-4. **VERY IMPORTANT:** Backup your wallet seed with `sudo docker exec CONTAINER_ID --wallet_decrypt_unsafe --wallet=000D1BAEC8EC208142C99059B393051BAC8380F9B5A2E6B2489A277D81789F3F` Put your own wallet ID. **Output is your wallet seed, which is your "key". It's strongly recommended to store it in a safe place.**
+4. **VERY IMPORTANT:** Backup your wallet seed with `sudo docker exec CONTAINER_ID ./badem_node --wallet_decrypt_unsafe --wallet=000D1BAEC8EC208142C99059B393051BAC8380F9B5A2E6B2489A277D81789F3F` Put your own wallet ID. **Output is your wallet seed, which is your "key". It's strongly recommended to store it in a safe place.**
