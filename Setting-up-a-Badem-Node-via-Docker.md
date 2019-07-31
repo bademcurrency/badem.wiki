@@ -11,7 +11,8 @@ The easiest way to set up a Badem node is to use Docker. It does the installatio
 1. `sudo docker ps` to find the CONTAINER ID.  ![Docker Container ID](https://raw.githubusercontent.com/bademcurrency/badem/master/images/docker%20container%20id.png)
 2. `sudo docker stop CONTAINER_ID` (based on the screenshot, it's `sudo docker stop d528b03de0c5`)
 3. That's it. `sudo docker start CONTAINER_ID` to start it again.
-
+### Best way to check if your node is working:
+Use this RPC command to check the current block count: `curl -d '{ "action": "block_count" }' [::1]:2225`
 ### Creating a wallet and adding accounts
 [Many commands can be used with RPC protocol.](https://github.com/nanocurrency/raiblocks/wiki/RPC-protocol) Initially RPC is disabled - let's enable it first.
 1. Stop the node with the 'How to stop node' instructions above.
