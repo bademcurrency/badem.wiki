@@ -4,8 +4,7 @@ The easiest way to set up a Badem node is to use Docker. It does the installatio
 `sudo apt install -y docker.io`
 
 ## 2. Pulling docker image and starting the node
-`sudo docker run --restart=unless-stopped -d -p 2224:2224/udp -p 2224:2224 -p [::1]:2225:2225 -v ~:/root bademcurrency/badem:latest`
-(for "numbers" branch, use **bademcurrency/badem:numbers**)
+`sudo docker run --restart=unless-stopped -d -p 2224:2224/udp -p 2224:2224 -p [::1]:2225:2225 -v ~:/root bademcurrency/badem
 <br><br>That's it! You can use [an open port check tool](https://www.yougetsignal.com/tools/open-ports/) to check whether if your node is working and public. Port number is 2224.
 ### How to stop node:
 1. `sudo docker ps` to find the CONTAINER ID.  ![Docker Container ID](https://raw.githubusercontent.com/bademcurrency/badem/master/images/docker%20container%20id.png)
