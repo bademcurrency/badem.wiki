@@ -13,7 +13,7 @@ The easiest way to set up a Badem node is to use Docker. It does the installatio
 ### Best way to check if your node is working:
 Use this RPC command to check the current block count: `curl -d '{ "action": "block_count" }' [::1]:2225`
 ### Creating a wallet and adding accounts
-[Many commands can be used with RPC protocol.](https://github.com/nanocurrency/raiblocks/wiki/RPC-protocol) Initially RPC is disabled - let's enable it first.
+[Many commands can be used with RPC protocol.](https://docs.nano.org/commands/rpc-protocol/) Initially RPC is disabled - let's enable it first.
 1. Stop the node with the 'How to stop node' instructions above.
 2. Edit "Badem/config.json" with a text editor. (e.g `nano Badem/config.json`).<br>
 "rpc_enable": "**false**" -> "rpc_enable": "**true**"<br>
